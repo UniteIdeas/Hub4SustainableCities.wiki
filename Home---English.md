@@ -9,12 +9,19 @@ Construction21 is a professional social media dedicated to sustainable buildings
 They can :
 
 •	find the latest news on sustainable construction, 
+
 •	share their own news by publishing articles, videos or events
+
 •	study feedbacks from the field submitted by their peers through building, district or infrastructure case studies
+
 •	submit case studies to highlight their exemplary realizations, share their experience and solutions
+
 •	find trainings matching their needs in the field of sustainable buildings and cities
+
 •	list trainings provided by their company
+
 •	exchange with peers on specific topics within the communities
+
 
 
 .......
