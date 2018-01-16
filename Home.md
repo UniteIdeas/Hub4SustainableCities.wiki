@@ -1,5 +1,8 @@
 # Construction21 - #Hub4SustainableCities project
 An international knowledge hub aiming to accelerate buildings and cities transition to green.
+Find out more abpout this project at the [#Hub4Sustainability Challenge on Unite Ideas](https://ideas.unite.un.org)
+
+
 ![Construction21](https://www.construction21.org/china/images/C21_%E4%B8%AD%E5%9B%BD.png)
 
 ## WHAT IS CONSTRUCTION21 ?
