@@ -68,9 +68,9 @@ Le modèle de données actuel ne permet pas aisément d'effectuer des modificati
 Développé sous forme MVC, le contrôleur ainsi que la vue seront modifiés automatiquement. La vue dépendra d'un template qui lui pourra être défini séparément.
 Le form builder devra proposer l'ensemble des types utilisés généralement (text field, date field, multi field, web editor, auto completion, combo box etc. 
 
-Exemples de librairies disponibles en Open Source :
-Pour react : https://github.com/mozilla-services/react-jsonschema-form
-Pour angular: https://github.com/json-schema-form/angular-schema-form
+Exemples de librairies disponibles en Open Source :  
+Pour react : https://github.com/mozilla-services/react-jsonschema-form  
+Pour angular: https://github.com/json-schema-form/angular-schema-form  
 
 Qualification de la donnée :
 * Langue (non obligatoire pour les contenus non traduits)
@@ -82,3 +82,33 @@ Qualification de la donnée :
 Multilinguisme :
 Une gestion via fichier YAML permettra de paramétrer les dictionnairesUn découpage par type pourra être proposé afin de simplifier la gestion en ligne.
 Dans le cadre de l'application sur le projet Construction21, une architecture de données pour les études de cas bâtiments sera fournie via un tableur afin de paramétrer le modèle.
+
+## Management
+Une interface backoffice permettra de créer les modèles de données, la création de portails, la gestion des utilisateurs, la gestion d'ACL (par langue, pays, mot clés), la gestion des données (études de cas), via une interface de publication, modération et traduction (langues identifiées sur le réseau)
+
+## Mise en œuvre
+Fonctionnalités déployées :
+* Création de plusieurs portails via le back office.
+* Back office de gestion (portails, membres, types de données (étude de cas dans cet exemple mais pourra intégrer news, organisation lorsque de nouveaux types seront créés)
+* Une interface de traduction automatique affecté aux types de données (étude de cas dans cet exemple, avec possibilité de modifier la traduction)- Une interface d'inscription
+* Une interface de gestion de préférences utilisateurs (définies via le form builder)
+* Une interface de publication d'étude de cas front office pour les utilisateurs.
+* Page d'accueil des portails et page personnalisée du membre (extraction des études de cas en fonction de critères)
+
+Import des données (études de cas) actuelles sur les portails initialisés qui seront fournies via un tableur pour les 4 portails cités ci-dessous)
+
+Livrables attendus :
+Une version finalisée d'un réseau de plateformes intégrant :
+* 1 portail International en Anglais, 1 portail français, 1 portail marocain, 1 portail espagnol.   (La définition de portail étant dynamique, nous nous limiterons à 4 portails pour la démonstration)
+* Proposition d'une UI avec une UX optimale
+* Justification des modèles définis
+* Justification de l'architecture
+* Code commenté
+
+## Spécifications techniques (recommandations)
+Technologies souhaitées (dans leur dernière version) : 
+* Back: Framework PHP Laravel ou Symphony
+* Front: Angular ou ReactJs
+* Données: MariaDb ou autre
+* CSS: Bootstrap, UIkit ou autre (Responsive)
+
