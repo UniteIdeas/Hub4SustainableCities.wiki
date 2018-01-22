@@ -3,7 +3,7 @@ An international knowledge hub aiming to accelerate buildings and cities transit
 Find out more about this project at the [#Hub4Sustainability Challenge on Unite Ideas](https://ideas.unite.un.org)
 
 
-![Construction21](https://www.construction21.org/china/images/C21_%E4%B8%AD%E5%9B%BD.png)
+![Hub4SustainableCities](https://cloud.ciridd.org/index.php/s/ejpRaiPSmGH1dwE/download)
 
 ## WHAT IS CONSTRUCTION21 ?
 
